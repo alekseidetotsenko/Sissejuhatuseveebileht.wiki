@@ -1,4 +1,4 @@
-Welcome to the Sissejuhatuseveebileht wiki!
+
 
 Info loodava veebilehe kohta: 
 Lehe eesmärk on anda infot erinevate Tartu ja Tartu lähisümbruse vabaaja veetmise võimaluste kohta.
